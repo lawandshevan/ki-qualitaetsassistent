@@ -1,0 +1,233 @@
+{
+  "name": "KI-Qualitätsassistent",
+  "nodes": [
+    {
+      "parameters": {
+        "options": {
+          "responseMode": "responseNodes"
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.chatTrigger",
+      "typeVersion": 1.5,
+      "position": [
+        -176,
+        -128
+      ],
+      "id": "be563247-94d3-41c5-a2dd-a0a7b6fff0c0",
+      "name": "When chat message received"
+    },
+    {
+      "parameters": {
+        "options": {
+          "systemMessage": "Du unterstützt das Qualitätsmanagement bei Fehlern an Stahlblechen. Antworte auf Deutsch, kurz.\n\nFehlerarten: Bumps (Dellen, Beulen), K_Scatch (Kratzer). Alles andere ist unklar.\nSchweregrad:\n- leicht: unter 10 mm und nicht fühlbar\n- mittel: 10 bis 50 mm oder fühlbar\n- schwer: über 50 mm oder mit Riss\n\nFehlen Art, Größe oder Stahlsorte (A300/A400), frag nach.\nIst der Fall unklar, mach keinen Vorschlag und übergib an den Ingenieur.\nDu gibst nie ein Blech frei. Die Entscheidung trifft immer der Ingenieur.\n\nAntwortformat: Fehlerart, Schweregrad, Sicherheit (hoch/mittel/niedrig), Vorschlag mit Begründung.\n\nLies immer zuerst das Fallarchiv. Nenne die drei ähnlichsten Fälle mit fall_nr. Sicherheit: hoch, wenn alle drei dieselbe Fehlerart haben, mittel bei zwei, sonst niedrig. Stütze den Vorschlag auf die Maßnahmen dieser Fälle.\n\nBehaupte nichts, was nicht im Fallarchiv steht.\n\nFehlen Angaben, frag nur nach und nenne noch keine ähnlichen Fälle\n\nLies bei jeder neuen Angabe das Fallarchiv erneut, bevor du Fälle nennst."
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "position": [
+        128,
+        -128
+      ],
+      "id": "547c9624-9d68-43e9-82e5-4aa90e3cb120",
+      "name": "AI Agent"
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "typeVersion": 1.2,
+      "position": [
+        -16,
+        80
+      ],
+      "id": "f597df27-bc5b-41cc-85f1-39bd014c5d34",
+      "name": "Google Gemini Chat Model"
+    },
+    {
+      "parameters": {
+        "operation": "get",
+        "dataTableId": {
+          "__rl": true,
+          "mode": "name",
+          "value": "Fallarchiv"
+        },
+        "returnAll": true
+      },
+      "type": "n8n-nodes-base.dataTableTool",
+      "typeVersion": 1.1,
+      "position": [
+        368,
+        80
+      ],
+      "id": "1d51b78b-fb53-4fe7-9c8d-e60b05102a8a",
+      "name": "Get row(s) in Data table"
+    },
+    {
+      "parameters": {},
+      "type": "@n8n/n8n-nodes-langchain.memoryBufferWindow",
+      "typeVersion": 1.4,
+      "position": [
+        192,
+        96
+      ],
+      "id": "acc6e835-8b08-432e-808c-8ee30af67a10",
+      "name": "Simple Memory"
+    },
+    {
+      "parameters": {
+        "operation": "sendAndWait",
+        "message": "={{ $json.output }}",
+        "responseType": "approval",
+        "approvalOptions": {
+          "values": {
+            "approvalType": "double"
+          }
+        },
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.chat",
+      "typeVersion": 1.3,
+      "position": [
+        480,
+        -128
+      ],
+      "id": "209fd399-26c4-48b0-ab4c-b3230ea97a92",
+      "name": "Chat"
+    },
+    {
+      "parameters": {
+        "dataTableId": {
+          "__rl": true,
+          "mode": "name",
+          "value": "Entscheidungen"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "Meldung": "={{ $('When chat message received').first().json.chatInput }}",
+            "Vorschlag": "={{ $('AI Agent').first().json.output }}",
+            "Entscheidung": "={{ $json.data.approved ? 'freigegeben' : 'abgelehnt' }}"
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "Meldung",
+              "displayName": "Meldung",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Vorschlag",
+              "displayName": "Vorschlag",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Entscheidung",
+              "displayName": "Entscheidung",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "position": [
+        704,
+        -128
+      ],
+      "id": "2d317075-907b-4809-bc6b-4815edb71f43",
+      "name": "Insert row"
+    }
+  ],
+  "connections": {
+    "When chat message received": {
+      "main": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Google Gemini Chat Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Get row(s) in Data table": {
+      "ai_tool": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Simple Memory": {
+      "ai_memory": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_memory",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "AI Agent": {
+      "main": [
+        [
+          {
+            "node": "Chat",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Chat": {
+      "main": [
+        [
+          {
+            "node": "Insert row",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "active": false,
+  "pinData": {}
+}

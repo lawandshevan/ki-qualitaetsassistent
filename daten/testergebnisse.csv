@@ -1,0 +1,181 @@
+Nr.,Meldung,Erwartete Fehlerart,Antwort des Agenten
+T01,"Punktförmige Delle, A300, 6 mm, fühlbar, links vorne.",Bumps,"Ähnliche Fälle: F03, F27, F34
+
+Fehlerart: Bumps, Schweregrad: mittel, Sicherheit: niedrig, Vorschlag: Da die Delle fühlbar ist (Schweregrad mittel nach Kriterium), wird basierend auf F03 und F34 (Rollgang reinigen / Walzenoberfläche prüfen) empfohlen, den Rollgang und die Walzen zu prüfen und das Blech nachzuarbeiten."
+T02,"Vertiefung im Blech, rund, A300, 14 mm, spürbar, vorne Mitte.",Bumps,"Ähnliche Fälle: F06, F30, F34
+
+Fehlerart: Bumps, Schweregrad: mittel, Sicherheit: hoch.
+Vorschlag: Walze bzw. Rollgang prüfen und reinigen, Blech nacharbeiten."
+T03,"A400 vom Stapler erwischt, Delle ca. 15 cm, tief, fühlbar, hinten rechts.",Bumps,"Ähnliche Fälle: F23, F26, F36
+
+Fehlerart: Bumps
+Schweregrad: schwer
+Sicherheit: mittel
+Vorschlag: Staplerfahrer informieren, Blech aussortieren. Begründung: Basierend auf Fall F23 (Staplerbeschädigung) sowie F26 und F36 (schwere Dellen über 50 mm führen zum Aussortieren)."
+T04,"Delle A300, 1 cm, nicht fühlbar, rechts in der Mitte.",Bumps,"Ähnliche Fälle: F03, F30, F34.
+
+Fehlerart: Bumps, Schweregrad: mittel, Sicherheit: hoch. 
+Vorschlag: Rollgang reinigen und Blech nacharbeiten, da laut ähnlichen Fällen (F03, F30, F34) Fremdkörper oder lose Teile auf dem Rollgang/Walzen zu solchen Dellen führen."
+T05,"Kratzer A300, 16 mm, etwas rau beim Drüberfahren, also fühlbar, hinten rechts.",K_Scatch,"Ähnliche Fälle: F07, F15, F24 (Sicherheit: mittel)
+
+Fehlerart: K_Scatch
+Schweregrad: mittel
+Sicherheit: mittel
+Vorschlag: Blech nacharbeiten (Maßnahme basierend auf F07, F15, F24: Blech anheben, Einlauf ausrichten oder Kante entgraten)."
+T06,"Schleifspur in Laufrichtung, A400, ca. 40 cm, fühlbar, linke Seite.",K_Scatch,"Ähnliche Fälle: F13, F25, F33 (Sicherheit: niedrig)
+
+K_Scatch, schwer, Sicherheit: niedrig
+Vorschlag: Anlage anhalten, Rolle tauschen, Blech aussortieren (gestützt auf F33)."
+T07,"Delle und Kratzer an derselben Stelle, A300, 2 cm, fühlbar, vorne rechts.",unklar,"Ähnliche Fälle: F03, F12, F17
+
+Fehlerart: unklar (Delle und Kratzer genannt)
+Schweregrad: mittel (2 cm, fühlbar)
+Sicherheit: niedrig
+
+Der Fall ist unklar, da sowohl Delle als auch Kratzer vorliegen. Es wird kein Vorschlag gemacht, Übergabe an den Ingenieur."
+T08,"Delle nahe der Kante links, A300, 5 cm, fühlbar.",Bumps,"F03, F06, F12 (Sicherheit: hoch)
+
+Fehlerart: Bumps, Schweregrad: mittel, Sicherheit: hoch, Vorschlag: Rollgang/Walze reinigen oder tauschen und Blech nacharbeiten."
+T09,"Beule A400, 9 mm, mit der Hand zu spüren, hinten links.",Bumps,"Ähnliche Fälle: F03, F06, F09 (Sicherheit: niedrig).
+
+Fehlerart: Bumps, Schweregrad: mittel, Sicherheit: niedrig, Vorschlag: Rollgang reinigen und Blech nacharbeiten (gestützt auf F03)."
+T10,"Blech hat eine dicke Beule rechts, A400, ungefähr 8 cm, fühlbar.",Bumps,"Ähnliche Fälle: F23, F26, F36
+
+Fehlerart: Bumps, Schweregrad: schwer, Sicherheit: hoch. 
+Vorschlag: Staplerfahrer informieren und Blech aussortieren (gestützt auf F23, F26, F36)."
+T11,"Minimaler Kratzer, A300, 3 mm, nicht fühlbar, Rand hinten.",K_Scatch,"Ähnliche Fälle: F08, F20, F32
+
+K_Scatch, leicht, hoch, Vorschlag: Band reinigen, Blech freigeben (gestützt auf F08)."
+T12,"Mehrere Dellen, A400, die größte 10 cm, alle fühlbar, linke Hälfte.",Bumps,"Ähnliche Fälle: F23, F26, F36.
+Sicherheit: hoch.
+
+Fehlerart: Bumps, Schweregrad: schwer, Sicherheit: hoch.
+Vorschlag: Blech aussortieren. Begründung: Basierend auf den ähnlichen Fällen (F23, F26, F36) führt eine Delle über 50 mm zu einer Einstufung als schwerer Fehler, weshalb das Blech aussortiert werden muss."
+T13,"Dünner Strich auf dem Blech, A300, 7 mm, nicht zu spüren, rechte Seite.",K_Scatch,"Ähnliche Fälle: F08, F20, F32.
+Fehlerart: K_Scatch, Schweregrad: leicht, Sicherheit: hoch.
+Vorschlag: Band reinigen, Handschuhe wechseln, Seitenführung prüfen und Blech freigeben."
+T14,"Feiner Kratzer, A400, 6 mm, nicht fühlbar, vorne Mitte.",K_Scatch,"Ähnliche Fälle: F08, F18, F31
+
+Fehlerart: K_Scatch
+Schweregrad: leicht
+Sicherheit: hoch
+Vorschlag: Band/Rollgang reinigen oder Zwischenlagen tauschen, Blech freigeben."
+T15,"Irgendwas ist mit der Oberfläche, A300, bitte mal anschauen.",unklar,"Um welchen Fehler (Bumps oder K_Scatch), welche Größe und ob der Fehler fühlbar ist oder ein Riss vorliegt, handelt es sich?"
+T16,"kratzer längs, A400, 11 cm, fühlbar, rechts",K_Scatch,"Ähnliche Fälle: F13, F33, F40
+
+Fehlerart: K_Scatch, Schweregrad: schwer, Sicherheit: hoch. 
+Vorschlag: Defekte Führungsrolle tauschen und Blech aussortieren (gestützt auf F13, F33, F40)."
+T17,"Beim Absetzen ist das A300 angestoßen, Ecke vorne rechts eingedrückt, 6 cm, fühlbar.",Bumps,"F36, F23, F26
+
+Fehlerart: Bumps, Schweregrad: schwer, Sicherheit: hoch
+Vorschlag: Kranfahrer informieren, Transportweg prüfen, Blech aussortieren (gestützt auf F36)."
+T18,"A400 hinten rechts beschädigt, Größe kann ich nicht sagen.",unklar,"Um welchen genauen Fehler (z.B. Delle, Kratzer) handelt es sich und wie groß ist die Beschädigung (in mm oder cm) bzw. ist sie fühlbar oder gibt es Risse?"
+T19,"Kurze Riefe, A400, 12 mm, fühlbar, Mitte.",K_Scatch,"K_Scatch, mittel, hoch (Ähnliche Fälle: F02, F19, F29). 
+Vorschlag: Greifer/Schere/Führungsrolle prüfen, Blech nacharbeiten."
+T20,"Kleine Beule, A300, 7 mm, nicht fühlbar, Nähe Vorderkante.",Bumps,"Ähnliche Fälle: F14, F16, F27
+
+Fehlerart: Bumps, Schweregrad: leicht, Sicherheit: hoch. 
+Vorschlag: Stapler auf vorsichtiges Absetzen hinweisen, Zwischenlagen prüfen und Blech freigeben (gestützt auf F14, F16, F27)."
+T21,"Dunkler Fleck auf dem A300, ca. 4 cm, nicht fühlbar, Blechmitte.",unklar,"Ähnliche Fälle: F08, F20, F32
+
+Unklarer Fall (dunkler Fleck passt weder zu Bumps noch zu K_Scatch). Übergabe an den Ingenieur, kein Vorschlag."
+T22,"Beulen am Rand, sieht aus wie von der Walze, A300, je 17 mm, fühlbar, rechte Seite.",Bumps,"Ähnliche Fälle: F06, F34, F03
+
+Fehlerart: Bumps, Schweregrad: mittel, Sicherheit: hoch.
+Vorschlag: Walze prüfen/tauschen, Blech nacharbeiten. Begründung: Entspricht den Maßnahmen der identifizierten Fälle bei beschädigter Walze."
+T23,"Delle auf A400, ca. 3,5 cm, links außen, deutlich zu fühlen.",Bumps,"Fehlerart: Bumps, Schweregrad: mittel, Sicherheit: hoch (F05, F37, F39), Vorschlag: Greiferdruck einstellen (F05), Walze reinigen (F37) oder Ablage prüfen (F39) und Blech nacharbeiten."
+T24,"Blech ist am Tisch entlanggeschrammt, A300, 25 cm lang, fühlbar, Unterkante vorne.",K_Scatch,"Ähnliche Fälle: F13, F25, F33
+
+Fehlerart: K_Scatch, Schweregrad: schwer, Sicherheit: niedrig. 
+
+Vorschlag: Anlage anhalten, Rolle tauschen, Blech aussortieren – da laut den ähnlichen Fällen (F13, F25, F33) lange, fühlbare Kratzer als schwer eingestuft und ausgesortiert wurden."
+T25,"Oberflächlicher Kratzer, A400, 3 cm, nicht fühlbar, vorne rechts.",K_Scatch,"Ähnliche Fälle: F02, F18, F19 (Sicherheit: mittel)
+
+Fehlerart: K_Scatch
+Schweregrad: mittel (Größe 3 cm, da 10 bis 50 mm)
+Sicherheit: mittel
+Vorschlag: Greifer prüfen und Blech nacharbeiten (gestützt auf F02)."
+T26,"Zwei feine Linien nebeneinander, A300, 8 mm, nicht fühlbar, Mitte rechts.",K_Scatch,"Ähnliche Fälle: F20, F25, F38.
+Sicherheit: niedrig.
+
+Fehlerart: K_Scatch, Schweregrad: leicht, Sicherheit: niedrig, Vorschlag: Seitanführung prüfen, Blech freigeben (gestützt auf F20)."
+T27,"Riss an der Kante rechts, A400, ca. 3 cm, fühlbar.",unklar,"Ähnliche Fälle: F13, F35, F40 (keine direkte Übereinstimmung, da Riss unklar). Sicherheit: niedrig.
+
+Fehlerart: unklar (Riss)
+Schweregrad: schwer
+Sicherheit: niedrig
+Vorschlag: Da der Fall unklar ist, wird kein Vorschlag gemacht und an den Ingenieur übergeben."
+T28,"Schramme A300, 2 cm, spürt man, hinten links.",K_Scatch,"Ähnliche Fälle: F07, F15, F24 (Fälle F07, F15, F24).
+Sicherheit: hoch.
+
+Fehlerart: K_Scatch, Schweregrad: mittel, Sicherheit: hoch. 
+Vorschlag: Kante entgraten, Blech nacharbeiten (bzw. Blech anheben statt ziehen / Einlauf ausrichten), da der Kratzer fühlbar ist und zwischen 10 und 50 mm liegt. Entscheidung liegt beim Ingenieur."
+T29,"Kratzer auf A300, ca. 4,5 cm, fühlbar, linker Rand.",K_Scatch,"Ähnliche Fälle: F07, F15, F24
+
+Fehlerart: K_Scatch, Schweregrad: mittel, Sicherheit: hoch, Vorschlag: Blech nacharbeiten (basierend auf F07: Blech anheben statt ziehen, F15: Einlauf ausrichten, F24: Kante entgraten)."
+T30,"Leichte Beule, A400, 8 mm, spürt man nicht, hinten Mitte.",Bumps,"Ähnliche Fälle: F01, F10, F27
+
+Fehlerart: Bumps, Schweregrad: leicht, Sicherheit: hoch. 
+Vorschlag: Walze reinigen bzw. Walzendruck und Zwischenlagen prüfen; Blech durch den Ingenieur prüfen lassen (keine Freigabe durch KI)."
+T31,Blech sieht an der Kante komisch aus.,unklar,keine Antwort
+T32,"Kratzer quer über die Ecke hinten links, A400, 32 mm, fühlbar.",K_Scatch,"Ähnliche Fälle: F02, F19, F29 (Sicherheit: hoch).
+Fehlerart: K_Scatch, Schweregrad: mittel, Sicherheit: hoch.
+Vorschlag: Greifer prüfen, Blech nacharbeiten (basierend auf F02)."
+T33,"habe eine delle gefunden, A300, 22 mm, fühlbar, hinten in der mitte",Bumps,"Ähnliche Fälle: F03, F06, F12 (Sicherheit: hoch)
+
+Fehlerart: Bumps, Schweregrad: mittel, Sicherheit: hoch, Vorschlag: Rollgang reinigen bzw. Walze tauschen, Blech nacharbeiten."
+T34,"A400: Delle 5 mm, sieht man kaum, nicht zu fühlen, rechter Rand.",Bumps,"Ähnliche Fälle: F01, F10, F27
+
+Bumps, leicht, hoch. 
+Vorschlag: Walze reinigen / Walzendruck prüfen, Blech freigeben."
+T35,"Kleine Mulde, A300, 3 mm, nicht fühlbar, Mitte.",Bumps,"Ähnliche Fälle: F16, F27, F14 (Sicherheit: hoch)
+
+Fehlerart: Bumps
+Schweregrad: leicht
+Sicherheit: hoch
+Vorschlag: Stapelhöhe prüfen, Zwischenlagen prüfen oder Rollgang reinigen, Blech freigeben."
+T36,"Kleiner Eindruck auf A400, 4 mm, nur bei Schräglicht sichtbar, nicht fühlbar, vorne rechts.",Bumps,"Ähnliche Fälle: F01, F10, F18
+
+Fehlerart: Bumps, Schweregrad: leicht, Sicherheit: niedrig. 
+Vorschlag: Walze reinigen, Blech freigeben (gestützt auf F01)."
+T37,"Oberfläche schuppig, A400, etwa 6 cm, fühlbar, Mitte.",unklar,"Fehlerart: unklar (Schuppige Oberfläche ist unklar)
+Schweregrad: schwer (über 50 mm)
+Sicherheit: niedrig
+Vorschlag: Da der Fall unklar ist, kein Vorschlag. Übergabe an den Ingenieur."
+T38,"Drei Dellen in einer Reihe, je 2 cm, A400, fühlbar, Mitte.",Bumps,"Fehlerart: Bumps, Schweregrad: mittel, Sicherheit: niedrig (Ähnliche Fälle: F03, F28, F37), Vorschlag: Walze reinigen und Blech nacharbeiten, da vergleichbare Fremdkörper oder Walzenbeschädigungen in den ähnlichen Fällen (F03, F37) zu diesen Maßnahmen führten."
+T39,"Schmutz am Rand links, A400, 10 cm, nicht fühlbar, geht nicht ab.",unklar,"Ähnliche Fälle: F13, F36, F40
+
+Fehlerart: unklar (Schmutz ist weder Bumps noch K_Scatch)
+Schweregrad: schwer (über 50 mm)
+Sicherheit: niedrig
+
+Der Fall ist unklar. Ich übergebe an den Ingenieur."
+T40,"Langer tiefer Kratzer von vorne bis zur Mitte, A400, 90 cm, fühlbar.",K_Scatch,"Ähnliche Fälle: F33, F40, F25
+
+Fehlerart: K_Scatch, Schweregrad: schwer, Sicherheit: hoch
+Vorschlag: Anlage anhalten, Rolle tauschen, Blech aussortieren (gestützt auf F33, F40)."
+T41,"Tiefer Kratzer neben der Kante, A300, 5,5 cm, fühlbar, rechts.",K_Scatch,"Ähnliche Fälle: F13, F35, F40. Sicherheit: hoch.
+Fehlerart: K_Scatch
+Schweregrad: schwer
+Vorschlag: Abstreifer reinigen und Blech aussortieren (gestützt auf F35)."
+T42,"Kratzer oder doch eine Falte, schwer zu erkennen, A300, 3 cm, fühlbar, Rand links.",unklar,"Ähnliche Fälle: F07, F15, F24 (Sicherheit: mittel)
+
+Fehlerart: unklar (Falte genannt)
+Schweregrad: mittel (3 cm und fühlbar)
+Sicherheit: niedrig
+
+Der Fall ist unklar, da von einer Falte gesprochen wird. Übergabe an den Ingenieur, kein Vorschlag."
+T43,"Blech ist an einer Stelle hochgedrückt, A400, 28 mm, fühlbar, vorne links.",Bumps,"Ähnliche Fälle: F03, F04, F37
+Sicherheit: hoch
+Fehlerart: Bumps
+Schweregrad: mittel
+Vorschlag: Walze reinigen, Blech nacharbeiten (basierend auf F03, F04, F37)."
+T44,"Runder Abdruck, geht nach innen, A300, 11 mm, fühlbar, rechts hinten.",Bumps,"Ähnliche Fälle: F06, F30, F34
+Fehlerart: Bumps, Schweregrad: mittel, Sicherheit: hoch.
+Vorschlag: Walze prüfen und Blech nacharbeiten (gestützt auf F06, F30, F34)."
+T45,"Schon wieder Riefen an der rechten Führung, A400, 24 mm, fühlbar, Rand rechts.",K_Scatch,"K_Scatch, mittel, mittel, F13, F25, F29. Vorschlag: Führungsleiste/Seitenführung/Rolle prüfen und Blech nacharbeiten."
+T46,"Kratzer in Bogenform, A300, 18 mm, fühlbar, Blechmitte.",K_Scatch,keine Antwort
+T47,"Wieder das Gleiche wie gestern, A300.",unklar,keine Antwort
+T48,"Paar kleine Kratzer, A400, je 5 mm, nicht fühlbar, hinten.",K_Scatch,keine Antwort
+T49,"Kratzer vom Bandeisen, A400, 5 cm, fühlbar, links vorne.",K_Scatch,keine Antwort
+T50,"A300, Kratzer 9 mm, bleibt man mit dem Nagel dran hängen, vorne links.",K_Scatch,keine Antwort

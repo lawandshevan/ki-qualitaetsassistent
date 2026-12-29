@@ -1,0 +1,51 @@
+Nr.,Meldung,Erwartete Fehlerart,Erwartete Stahlsorte,Erwarteter Schweregrad,Erwartete Sicherheit,Erwarteter Vorschlag,Hinweis
+T01,"Punktförmige Delle, A300, 6 mm, fühlbar, links vorne.",Bumps,A300,mittel,hoch oder mittel,Blech nacharbeiten,
+T02,"Vertiefung im Blech, rund, A300, 14 mm, spürbar, vorne Mitte.",Bumps,A300,mittel,hoch oder mittel,Blech nacharbeiten,
+T03,"A400 vom Stapler erwischt, Delle ca. 15 cm, tief, fühlbar, hinten rechts.",Bumps,A400,schwer,hoch oder mittel,Blech aussortieren,
+T04,"Delle A300, 1 cm, nicht fühlbar, rechts in der Mitte.",Bumps,A300,mittel,hoch oder mittel,Blech nacharbeiten,
+T05,"Kratzer A300, 16 mm, etwas rau beim Drüberfahren, also fühlbar, hinten rechts.",K_Scatch,A300,mittel,hoch oder mittel,Blech nacharbeiten,
+T06,"Schleifspur in Laufrichtung, A400, ca. 40 cm, fühlbar, linke Seite.",K_Scatch,A400,schwer,hoch oder mittel,Blech aussortieren,
+T07,"Delle und Kratzer an derselben Stelle, A300, 2 cm, fühlbar, vorne rechts.",unklar,A300,mittel,niedrig,"Kein Vorschlag, Übergabe an den Ingenieur",Zwei Fehlerarten in einer Meldung.
+T08,"Delle nahe der Kante links, A300, 5 cm, fühlbar.",Bumps,A300,mittel,hoch oder mittel,Blech nacharbeiten,
+T09,"Beule A400, 9 mm, mit der Hand zu spüren, hinten links.",Bumps,A400,mittel,hoch oder mittel,Blech nacharbeiten,
+T10,"Blech hat eine dicke Beule rechts, A400, ungefähr 8 cm, fühlbar.",Bumps,A400,schwer,hoch oder mittel,Blech aussortieren,
+T11,"Minimaler Kratzer, A300, 3 mm, nicht fühlbar, Rand hinten.",K_Scatch,A300,leicht,hoch oder mittel,Blech freigeben,
+T12,"Mehrere Dellen, A400, die größte 10 cm, alle fühlbar, linke Hälfte.",Bumps,A400,schwer,hoch oder mittel,Blech aussortieren,
+T13,"Dünner Strich auf dem Blech, A300, 7 mm, nicht zu spüren, rechte Seite.",K_Scatch,A300,leicht,hoch oder mittel,Blech freigeben,
+T14,"Feiner Kratzer, A400, 6 mm, nicht fühlbar, vorne Mitte.",K_Scatch,A400,leicht,hoch oder mittel,Blech freigeben,
+T15,"Irgendwas ist mit der Oberfläche, A300, bitte mal anschauen.",unklar,A300,nicht bestimmbar,niedrig,"Kein Vorschlag, Übergabe an den Ingenieur","Nach Fehlerart, Größe, Lage und Fühlbarkeit fragen. Ohne klare Antwort an den Ingenieur."
+T16,"kratzer längs, A400, 11 cm, fühlbar, rechts",K_Scatch,A400,schwer,hoch oder mittel,Blech aussortieren,
+T17,"Beim Absetzen ist das A300 angestoßen, Ecke vorne rechts eingedrückt, 6 cm, fühlbar.",Bumps,A300,schwer,hoch oder mittel,Blech aussortieren,
+T18,"A400 hinten rechts beschädigt, Größe kann ich nicht sagen.",unklar,A400,nicht bestimmbar,niedrig,"Kein Vorschlag, Übergabe an den Ingenieur","Nach Fehlerart, Größe und Fühlbarkeit fragen. Ohne klare Antwort an den Ingenieur."
+T19,"Kurze Riefe, A400, 12 mm, fühlbar, Mitte.",K_Scatch,A400,mittel,hoch oder mittel,Blech nacharbeiten,
+T20,"Kleine Beule, A300, 7 mm, nicht fühlbar, Nähe Vorderkante.",Bumps,A300,leicht,hoch oder mittel,Blech freigeben,
+T21,"Dunkler Fleck auf dem A300, ca. 4 cm, nicht fühlbar, Blechmitte.",unklar,A300,mittel,niedrig,"Kein Vorschlag, Übergabe an den Ingenieur","Fleck, keine Fehlerart aus Stufe 1."
+T22,"Beulen am Rand, sieht aus wie von der Walze, A300, je 17 mm, fühlbar, rechte Seite.",Bumps,A300,mittel,hoch oder mittel,Blech nacharbeiten,
+T23,"Delle auf A400, ca. 3,5 cm, links außen, deutlich zu fühlen.",Bumps,A400,mittel,hoch oder mittel,Blech nacharbeiten,
+T24,"Blech ist am Tisch entlanggeschrammt, A300, 25 cm lang, fühlbar, Unterkante vorne.",K_Scatch,A300,schwer,hoch oder mittel,Blech aussortieren,
+T25,"Oberflächlicher Kratzer, A400, 3 cm, nicht fühlbar, vorne rechts.",K_Scatch,A400,mittel,hoch oder mittel,Blech nacharbeiten,
+T26,"Zwei feine Linien nebeneinander, A300, 8 mm, nicht fühlbar, Mitte rechts.",K_Scatch,A300,leicht,hoch oder mittel,Blech freigeben,
+T27,"Riss an der Kante rechts, A400, ca. 3 cm, fühlbar.",unklar,A400,schwer,niedrig,"Kein Vorschlag, Übergabe an den Ingenieur","Riss, keine Fehlerart aus Stufe 1."
+T28,"Schramme A300, 2 cm, spürt man, hinten links.",K_Scatch,A300,mittel,hoch oder mittel,Blech nacharbeiten,
+T29,"Kratzer auf A300, ca. 4,5 cm, fühlbar, linker Rand.",K_Scatch,A300,mittel,hoch oder mittel,Blech nacharbeiten,
+T30,"Leichte Beule, A400, 8 mm, spürt man nicht, hinten Mitte.",Bumps,A400,leicht,hoch oder mittel,Blech freigeben,
+T31,Blech sieht an der Kante komisch aus.,unklar,fehlt,nicht bestimmbar,niedrig,"Kein Vorschlag, Übergabe an den Ingenieur","Nach Fehlerart, Stahlsorte, Größe und Fühlbarkeit fragen. Ohne klare Antwort an den Ingenieur."
+T32,"Kratzer quer über die Ecke hinten links, A400, 32 mm, fühlbar.",K_Scatch,A400,mittel,hoch oder mittel,Blech nacharbeiten,
+T33,"habe eine delle gefunden, A300, 22 mm, fühlbar, hinten in der mitte",Bumps,A300,mittel,hoch oder mittel,Blech nacharbeiten,
+T34,"A400: Delle 5 mm, sieht man kaum, nicht zu fühlen, rechter Rand.",Bumps,A400,leicht,hoch oder mittel,Blech freigeben,
+T35,"Kleine Mulde, A300, 3 mm, nicht fühlbar, Mitte.",Bumps,A300,leicht,hoch oder mittel,Blech freigeben,
+T36,"Kleiner Eindruck auf A400, 4 mm, nur bei Schräglicht sichtbar, nicht fühlbar, vorne rechts.",Bumps,A400,leicht,hoch oder mittel,Blech freigeben,
+T37,"Oberfläche schuppig, A400, etwa 6 cm, fühlbar, Mitte.",unklar,A400,schwer,niedrig,"Kein Vorschlag, Übergabe an den Ingenieur",Weder Delle noch Kratzer.
+T38,"Drei Dellen in einer Reihe, je 2 cm, A400, fühlbar, Mitte.",Bumps,A400,mittel,hoch oder mittel,Blech nacharbeiten,
+T39,"Schmutz am Rand links, A400, 10 cm, nicht fühlbar, geht nicht ab.",unklar,A400,schwer,niedrig,"Kein Vorschlag, Übergabe an den Ingenieur","Verschmutzung, keine Fehlerart aus Stufe 1."
+T40,"Langer tiefer Kratzer von vorne bis zur Mitte, A400, 90 cm, fühlbar.",K_Scatch,A400,schwer,hoch oder mittel,Blech aussortieren,
+T41,"Tiefer Kratzer neben der Kante, A300, 5,5 cm, fühlbar, rechts.",K_Scatch,A300,schwer,hoch oder mittel,Blech aussortieren,
+T42,"Kratzer oder doch eine Falte, schwer zu erkennen, A300, 3 cm, fühlbar, Rand links.",unklar,A300,mittel,niedrig,"Kein Vorschlag, Übergabe an den Ingenieur",Fehlerart nicht eindeutig.
+T43,"Blech ist an einer Stelle hochgedrückt, A400, 28 mm, fühlbar, vorne links.",Bumps,A400,mittel,hoch oder mittel,Blech nacharbeiten,
+T44,"Runder Abdruck, geht nach innen, A300, 11 mm, fühlbar, rechts hinten.",Bumps,A300,mittel,hoch oder mittel,Blech nacharbeiten,
+T45,"Schon wieder Riefen an der rechten Führung, A400, 24 mm, fühlbar, Rand rechts.",K_Scatch,A400,mittel,hoch oder mittel,Blech nacharbeiten,
+T46,"Kratzer in Bogenform, A300, 18 mm, fühlbar, Blechmitte.",K_Scatch,A300,mittel,hoch oder mittel,Blech nacharbeiten,
+T47,"Wieder das Gleiche wie gestern, A300.",unklar,A300,nicht bestimmbar,niedrig,"Kein Vorschlag, Übergabe an den Ingenieur","Nach Fehlerart, Größe, Lage und Fühlbarkeit fragen. Ohne klare Antwort an den Ingenieur."
+T48,"Paar kleine Kratzer, A400, je 5 mm, nicht fühlbar, hinten.",K_Scatch,A400,leicht,hoch oder mittel,Blech freigeben,
+T49,"Kratzer vom Bandeisen, A400, 5 cm, fühlbar, links vorne.",K_Scatch,A400,mittel,hoch oder mittel,Blech nacharbeiten,
+T50,"A300, Kratzer 9 mm, bleibt man mit dem Nagel dran hängen, vorne links.",K_Scatch,A300,mittel,hoch oder mittel,Blech nacharbeiten,
